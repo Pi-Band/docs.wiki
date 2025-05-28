@@ -50,7 +50,7 @@ The installation method differs depending on the version of Raspberry Pi OS inst
       
    <sub><sup>Source: [Pimoroni](https://shop.pimoroni.com/cdn/shop/products/HyperPixel_4.0_4_of_7_1500x1500_crop_center.JPG?v=1559725080)<sup><sub>
 
-1. Boot up your Raspberry Pi.
+1. Power up your Raspberry Pi.
 
 <br />
 
@@ -83,7 +83,7 @@ By default, HyperPixel 4.0 will be in portrait mode (with Raspberry Pi's USB por
 
    <p align="center"><img src="https://github.com/user-attachments/assets/becb2757-6388-424a-bb25-3581b9c16bd1" alt="Raspberry Pi Screen Configuration: Previewing orientation" width="40%" /></p>
 
-1. Click the **Close** button to exit **Screen Configuration** tool.
+1. Click the **Close** button to exit the **Screen Configuration** tool.
 
 <br />
 
@@ -100,7 +100,7 @@ Raspberry Pi OS should autodetect the screen and enable the on-screen keyboard b
 
    <p align="center"><img src="https://github.com/user-attachments/assets/a38f8757-f2ce-4e76-ab6e-932fd7ddc952" alt="Configuring on-screen keyboard with Raspberry Pi Screen Configuration tool" width="40%" /></p>
 
-1. Click the **OK** button.
+1. Click the **OK** button to exit the **Raspberry Pi Configuration** tool.
 
 <br />
 
@@ -114,5 +114,5 @@ Screen blanking puts a display to sleep automatically after a certain period of 
 
    <p align="center"><img src="https://github.com/user-attachments/assets/66e1e625-f9a9-4537-8e27-f87b3a7d5594" alt="Configuring screen blanking with Raspberry Pi Screen Configuration tool" width="40%" /></p>
 
-1. Click the **OK** button.
+1. Click the **OK** button to exit the **Raspberry Pi Configuration** tool.
 
