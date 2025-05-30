@@ -4,7 +4,7 @@ Visual Studio Code is a free, cross-platform code editor developed by Microsoft.
 
 More information: https://code.visualstudio.com/
 
-1. Open the **Recommended Software** utility (Raspberry Pi menu > Preferences).
+1. Open the **Recommended Software** tool (Raspberry Pi menu > Preferences).
 1. Search for Visual Studio Code, and tick the box in the Install column.
 1. Click on the **Apply** button.
 
