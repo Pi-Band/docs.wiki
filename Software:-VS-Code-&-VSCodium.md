@@ -1,6 +1,6 @@
-## Visual Studio Code
+## Visual Studio Code (VS Code)
 
-Visual Studio Code (VS Code) is a free, cross-platform code editor developed by Microsoft.
+Visual Studio Code is a free, cross-platform code editor developed by Microsoft.
 
 More information: https://code.visualstudio.com/
 
