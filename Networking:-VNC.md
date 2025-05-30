@@ -32,7 +32,7 @@ Install a VNC client of your choice such as [RealVNC Viewer](https://www.realvnc
 
 <br />
 
-## Connect to your Raspberry Pi using VNC
+## Connect to your Raspberry Pi using VNC client
 
 1. Make sure your Raspberry Pi is powered up.
 
