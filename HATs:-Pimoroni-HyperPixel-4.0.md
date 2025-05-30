@@ -25,7 +25,7 @@ HyperPixel 4.0 uses all of Raspberry Pi's GPIO pins, so it is not generally poss
 
 The installation method differs depending on the version of Raspberry Pi OS installed on your Raspberry Pi. **The steps covered here are for Raspberry Pi OS Bookworm or newer**. For Raspberry Pi OS Bullseye or older, see [Primoroni's instructions](https://github.com/pimoroni/hyperpixel4). 
 
-1. Log into your Raspberry Pi and open a terminal window.
+1. Open a terminal window on your Raspberry Pi.
 
 1. Apply any pending Raspberry Pi OS updates.
 
