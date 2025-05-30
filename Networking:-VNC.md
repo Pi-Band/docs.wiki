@@ -24,9 +24,9 @@ VNC (Virtual Network Computing) provides secure graphical remote access to Raspb
    logout
    ```
 
-## Install VNC client on your computer*
+## Install VNC client on your computer
 
-\* This is the computer from which you are accessing your Raspberry Pi via VNC.
+This is the computer from which you are accessing your Raspberry Pi via VNC.
 
 Install a VNC client of your choice such as [RealVNC Viewer](https://www.realvnc.com/en/connect/download/viewer/) or [TigerVNC](https://tigervnc.org/).
 
