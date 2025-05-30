@@ -24,7 +24,7 @@ SSH (Secure SHell or Secure Scoket Shell) provides secure access to a terminal s
 
 <br />
 
-## Connect to your Raspberry Pi using SSH
+## Connect to your Raspberry Pi with SSH
 
 1. Make sure your Raspberry Pi is powered up.
 
