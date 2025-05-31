@@ -1,4 +1,10 @@
-SSH (Secure SHell or Secure Scoket Shell) provides secure access to a terminal session on your Raspberry Pi.
+SSH (Secure SHell or Secure Socket Shell) provides secure access to a terminal session on your Raspberry Pi.
+
+You will need to have at hand the username, password and hostname for your Raspberry Pi. If you are unsure of the hostname, log into your Raspberry Pi and run the following command in a terminal window:
+
+```
+hostname
+```
 
 <br />
 
@@ -45,12 +51,19 @@ SSH (Secure SHell or Secure Scoket Shell) provides secure access to a terminal s
    ```
    ssh me@raspberrypi.local
    ```
-
-   If you are unsure of the hostname, log into your Raspberry Pi and run the following command in a terminal window:
+   
+   If you are connecting to your Raspberry Pi with SSH for the first time, you may see a message like this:
 
    ```
-   hostname
+   The authenticity of host 'raspberrypi.local (fe80::5a8a:55c8:e127:36e8%en0)' can't be established.
+   ED25519 key fingerprint is SHA256:Yy45wWx+5AKJXi/5JunPQEHNiC6ffAlnwQLG+UrdIrI.
+   This key is not known by any other names.
+   Are you sure you want to continue connecting (yes/no/[fingerprint])?
    ```
+
+   Type `yes` and press the Enter key.
+   
+   When prompted, enter your username and password for your Raspberry Pi.
 
    Once you are successfully logged into your Raspberry Pi, the prompt in your terminal window would have changed to your Raspberry Pi username and hostname e.g. `me@raspberrypi:~ $`.
 
