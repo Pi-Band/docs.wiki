@@ -52,7 +52,7 @@ More information: https://vscodium.com/
 
 Accessing files on Raspberry Pi from another/remote computer that is on the same network as your Raspberry Pi via Visual Studio Code/VSCodium and SSH.
 
-You will need to have either Microsoft's [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) for Visual Studio Code or jean413's [Open Remote - SSH extension](https://github.com/jeanp413/open-remote-ssh) for VSCodium installed. In Visual Studio Code or VSCodium, open the Extensions panel in the primary sidebar, search for the relevant extension and install it.
+You will need to have either Microsoft's [Remote - SSH extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh) for Visual Studio Code or jean413's [Open Remote - SSH extension](https://github.com/jeanp413/open-remote-ssh) for VSCodium installed. In Visual Studio Code/VSCodium on your remote computer, open the **Extensions panel** in the primary sidebar using Shift + Command + X (Mac) / Ctrl + Shift + X (Windows/Linux), search for the relevant extension and install it.
 
 1. In Visual Studio Code/VSCodium on your remote computer, open the **Command Palette**, using Shift + Command + P (Mac) / Ctrl + Shift + P (Windows/Linux).
 1. Search for **Remote-SSH: Connect to Host...**
