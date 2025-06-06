@@ -1,5 +1,3 @@
-# Connect to Raspberry Pi using Serial/UART
-
 Access your Raspberry Pi from your laptop or desktop computer without a monitor, keyboard and mouse, or configuring networking.
 
 <br />
