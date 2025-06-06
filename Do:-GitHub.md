@@ -1,6 +1,10 @@
+This page covers commonly performed tasks. For full user guide and documentation, see [GitHub Docs](https://docs.github.com/).
+
+<br />
+
 ## Connecting to GitHub with SSH
 
-Using SSH, you can connect to your GitHub account without the need to give username and password each time you push changes to the remote repository.
+Using SSH, connect to your GitHub account without the need to give username and password each time you push changes to the remote repository.
 
 1. [Generate a new SSH key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
 
