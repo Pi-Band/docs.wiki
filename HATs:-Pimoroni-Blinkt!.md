@@ -28,13 +28,13 @@ The installation method differs depending on the version of Raspberry Pi OS inst
 1. Create a Python virtual environment for Pimoroni projects, if it doesn't already exist.
 
    ```
-   python3 -m venv --system-site-packages $HOME/.virtualenvs/pimoroni
+   python3 -m venv --system-site-packages ~/.virtualenvs/pimoroni
    ```
 
 1. Activate the virtual environment.
 
    ```
-   source $HOME/.virtualenvs/pimoroni/bin/activate
+   source ~/.virtualenvs/pimoroni/bin/activate
    ```
    
    Once the virtual environment is activated, your terminal prompt will be prefixed by `(pimoroni)` to remind you that you are working in a specific Python virtual environment.
@@ -54,13 +54,13 @@ The installation method differs depending on the version of Raspberry Pi OS inst
 1. Clone the Repackage branch of the blinkt code repository in the desired directory e.g. Downloads.
 
    ```
-   git clone -b repackage https://github.com/pimoroni/blinkt.git $HOME/Downloads/blinkt
+   git clone -b repackage https://github.com/pimoroni/blinkt.git ~/Downloads/blinkt
    ```
 
 1. Move to the downloaded repository and install blinkt.
 
    ```
-   cd $HOME/Downloads/blinkt/ && ./install.sh
+   cd ~/Downloads/blinkt/ && ./install.sh
    ```
 
    The installer script may output a warning like the following:
@@ -75,7 +75,7 @@ The installation method differs depending on the version of Raspberry Pi OS inst
 
    Respond **y** (yes) or **n** (no) to installing examples and/or documentation as preferred.
    
-   By default, examples and documentation are installed in `$HOME/Pimoroni/blinkt` directory. If you ever want to uninstall blinkt :scream: :sob:, a bash script to uninstall blinkt from your system (uninstall.sh) is also provided in the directory.
+   By default, examples and documentation are installed in `~/Pimoroni/blinkt` directory. If you ever want to uninstall blinkt :scream: :sob:, a bash script to uninstall blinkt from your system (uninstall.sh) is also provided in the directory.
 
 1. Verify the installation by running a couple of examples (see below)!
 
@@ -86,7 +86,7 @@ The installation method differs depending on the version of Raspberry Pi OS inst
 1. Activate the Pimoroni Python virtual environment, if you haven't already.
 
    ```
-   source $HOME/.virtualenvs/pimoroni/bin/activate
+   source ~/.virtualenvs/pimoroni/bin/activate
    ```
 
    Once the virtual environment is activated, your terminal prompt will be prefixed by `(pimoroni)` to remind you that you are working in a specific Python virtual environment.
@@ -94,7 +94,7 @@ The installation method differs depending on the version of Raspberry Pi OS inst
 1. Navigate to the examples folder inside the blinkt installation directory.
 
    ```
-   cd $HOME/Pimoroni/blinkt/examples
+   cd ~/Pimoroni/blinkt/examples
    ```
 
 1. Run a script in the examples folder.
