@@ -89,6 +89,7 @@ Remote GPIO allows a computer to interact with and control the GPIO (General Pur
 
 ## Usage
 
+- [Pimoroni Blinkt! via Remote GPIO](https://github.com/Pi-Band/docs/tree/main/Remote%20GPIO/blinkt)
 - [Remote GPIO Recipes](https://gpiozero.readthedocs.io/en/stable/recipes_remote_gpio.html)
 
 <br />
