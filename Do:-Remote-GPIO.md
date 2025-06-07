@@ -43,6 +43,8 @@ Remote GPIO allows a computer to interact with and control the GPIO (General Pur
    sudo systemctl enable pigpiod
    ```
 
+<br />
+
 ## Set up the controller computer
 
 1. Check that you have **pip** installed.
