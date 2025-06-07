@@ -19,7 +19,13 @@ The instructions on this page have been tested with:
 
 <br />
 
-## Installation
+## Installation of Pimoroni Blinkt!
+
+**There is a right way and a wrong way** to attach Blinkt! to Raspberry Pi. See the **Joining the Blinkt! to your Raspberry Pi** section in [Beginning with Blinkt!](https://learn.pimoroni.com/article/beginning-with-blinkt) - read it carefully before you smell your Blinkt! get fried :fire::skull:
+
+<br />
+
+## Installation of Pimoroni Blinkt! library
 
 The installation method differs depending on the version of Raspberry Pi OS installed on your Raspberry Pi. **The steps covered here are for Raspberry Pi OS Bookworm or newer**. For Raspberry Pi OS Bullseye or older, see [Primoroni's instructions](https://github.com/pimoroni/blinkt).
 
