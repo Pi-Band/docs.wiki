@@ -12,7 +12,9 @@ More information: https://code.visualstudio.com/
 
 ## VSCodium
 
-VSCodium is a community-driven, freely-licensed binary distribution of Microsoft’s editor Visual Studio Code.
+VSCodium is a community-driven, freely-licensed binary distribution of Microsoft’s editor Visual Studio Code, with telemetry disabled entirely and stripped of proprietary Microsoft features e.g. Live Share, Azure integrations.
+
+VSCodium doesn’t have direct access to the Microsoft Visual Studio Marketplace due to licensing restrictions, but you can enable it manually or use vendor-neutral and publicly hosted open source alternative such as the [Open VSX Registry](https://open-vsx.org/).
 
 More information: https://vscodium.com/
 
