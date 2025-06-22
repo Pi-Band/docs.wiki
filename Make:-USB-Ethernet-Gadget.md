@@ -94,11 +94,7 @@ It is assumed that you are starting out with a fresh Operating System (OS). If y
    >
    > The **cmdline.txt** file is located in **/boot/firmware** directory. Edit it as above.
 
-1. Open **firstrun.sh** with a plain text editor or terminal-based text editor, and find the line:
-
-   ```
-   rm -f /boot/firstrun.sh
-   ```
+1. Open **firstrun.sh** with a plain text editor or terminal-based text editor, and find the line `rm -f /boot/firstrun.sh`.
 
    Immediately above this line, we will be adding a few blocks of bash code for creating network connections. **The code differs depending on whether you intend to use Raspberry Pi or Mac/Windows computer as your Host Device.**
 
